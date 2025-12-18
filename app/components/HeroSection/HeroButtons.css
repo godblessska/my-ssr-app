@@ -1,0 +1,67 @@
+/* Левый контейнер с изображением и кнопками */
+.main-container {
+  width: 840px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Изображение сверху в левом контейнере */
+.main-container > img {
+  width: 840px;
+  height: 285px;
+  object-fit: cover;
+}
+
+/* Контейнер для трех кнопок */
+.buttons-row {
+  display: flex;
+  width: 840px;
+  height: 315px;
+  margin-top: 20px;
+}
+
+/* Большая кнопка СЛЕВА */
+.buttons-row > .buttonstyle:first-child {
+  width: 420px;
+  height: 315px;
+  flex-shrink: 0;
+}
+
+/* Контейнер с маленькими кнопками СПРАВА */
+.button-container {
+  width: 420px;
+  height: 315px;
+  display: flex;
+  flex-direction: column;
+  top: 570px;
+  left: 738px;
+  gap: 6px;
+}
+
+/* Каждая маленькая кнопка занимает ровно половину */
+.button-container > .buttonstyle {
+  width: 420px;
+  height: 157px; /* 315px / 2 */
+  flex-shrink: 0;
+}
+
+/* Изображения внутри больших кнопок */
+.b1im {
+  width: 420px;
+  height: 315px;
+}
+
+/* Изображения внутри маленьких кнопок */
+.b2-3im {
+  width: 400px;
+  height: 147px;
+}
+
+/* Общие стили для кнопок */
+.buttonstyle {
+  border: none;
+  background-color: white;
+  padding: 0;
+  margin: 0;
+  display: block;
+}

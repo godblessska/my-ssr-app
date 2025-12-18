@@ -1,0 +1,6 @@
+.image {
+  width: 480px;
+  height: 600px;
+  object-fit: cover;
+  margin-left: 0;
+}

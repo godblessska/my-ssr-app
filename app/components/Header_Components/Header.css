@@ -1,0 +1,83 @@
+/* Основной контейнер header */
+.full_container {
+  display: flex;
+  width: 90%;
+  max-width: 1600px; /* или нужная вам максимальная ширина */
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  box-sizing: border-box;
+  justify-self: center;
+}
+
+/* Логотип */
+.logo {
+  width: 220px;
+  height: 80px;
+  flex-shrink: 0;
+}
+
+/* Контейнер для навигации (центр) */
+.navigation-container {
+  position: relative;
+  flex: 1; /* занимает доступное пространство */
+  display: flex;
+  justify-content: center;
+  max-width: 600px; /* ограничиваем ширину */
+  margin: 0 20px;
+}
+
+/* Фоновое изображение для навигации */
+.headerlabel {
+  width: 100%;
+  height: auto;
+  max-height: 120px; /* ограничиваем высоту */
+  object-fit: cover; /* чтобы изображение заполняло контейнер */
+  border-radius: 10px;
+}
+
+/* Контейнер кнопок поверх изображения */
+.button-container1 {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  gap: 45px;
+  z-index: 10;
+}
+
+/* Кнопки навигации */
+.headerbuttons {
+  padding: 10px 20px;
+  background-color: white;
+  font-size: 18px;
+  border: none;
+  font-family: 'Arial';
+  color: black;
+  white-space: nowrap; /* чтобы текст не переносился */
+}
+
+.snc-container {
+  display: flex;
+  width: 260px;
+  justify-content: space-between;
+  flex-shrink: 0;
+}
+
+.sncpic {
+  width: 60px;
+  height: 60px;
+  transition: transform 0.3s ease;
+  background-color: white;
+  border: none;
+}
+
+.sncpic:hover {
+  transform: scale(1.1);
+}
+
+.sncbutton{
+  background-color: white;
+  border: none;
+}
