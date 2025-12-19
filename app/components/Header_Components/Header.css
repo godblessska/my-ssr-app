@@ -1,8 +1,7 @@
-/* Основной контейнер header */
 .full_container {
   display: flex;
   width: 90%;
-  max-width: 1600px; /* или нужная вам максимальная ширина */
+  max-width: 1600px; 
   justify-content: space-between;
   align-items: center;
   padding: 10px 20px;
@@ -10,33 +9,29 @@
   justify-self: center;
 }
 
-/* Логотип */
 .logo {
   width: 220px;
   height: 80px;
   flex-shrink: 0;
 }
 
-/* Контейнер для навигации (центр) */
 .navigation-container {
   position: relative;
-  flex: 1; /* занимает доступное пространство */
+  flex: 1; 
   display: flex;
   justify-content: center;
-  max-width: 600px; /* ограничиваем ширину */
+  max-width: 600px; 
   margin: 0 20px;
 }
 
-/* Фоновое изображение для навигации */
 .headerlabel {
   width: 100%;
   height: auto;
-  max-height: 120px; /* ограничиваем высоту */
-  object-fit: cover; /* чтобы изображение заполняло контейнер */
+  max-height: 120px; 
+  object-fit: cover; 
   border-radius: 10px;
 }
 
-/* Контейнер кнопок поверх изображения */
 .button-container1 {
   position: absolute;
   top: 50%;
@@ -47,7 +42,6 @@
   z-index: 10;
 }
 
-/* Кнопки навигации */
 .headerbuttons {
   padding: 10px 20px;
   background-color: white;
@@ -55,7 +49,7 @@
   border: none;
   font-family: 'Arial';
   color: black;
-  white-space: nowrap; /* чтобы текст не переносился */
+  white-space: nowrap;
 }
 
 .snc-container {

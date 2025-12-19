@@ -3,8 +3,8 @@ import Hero from "./components/HeroSection/Hero";
 import Products from "./components/Products/Products";
 
 export const metadata = {
-  title: 'Название вашего сайта',
-  description: 'Описание из Figma',
+  title: 'POPPY DRINK',
+  description: '',
 }
 
 export default function RootLayout({ children }) {

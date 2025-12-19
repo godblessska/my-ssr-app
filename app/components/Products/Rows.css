@@ -4,8 +4,8 @@
 }
 .product-container {
   display: flex;
-  gap: 40px; /* расстояние между картинками */
-  justify-content: center; /* выравнивание по центру */
-  align-items: center; /* выравнивание по вертикали */
+  gap: 40px; 
+  justify-content: center;
+  align-items: center;
   margin-top: 15px;
 }
