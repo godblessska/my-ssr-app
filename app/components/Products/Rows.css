@@ -1,0 +1,11 @@
+.productim{
+    width: 300px;
+    height: 515px;
+}
+.product-container {
+  display: flex;
+  gap: 40px; /* расстояние между картинками */
+  justify-content: center; /* выравнивание по центру */
+  align-items: center; /* выравнивание по вертикали */
+  margin-top: 15px;
+}
